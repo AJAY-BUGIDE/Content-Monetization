@@ -1,0 +1,36 @@
+{
+  "source": "demo",
+  "model": "Gradient Boosting",
+  "categories": {
+    "category": [
+      "Education",
+      "Gaming",
+      "Lifestyle",
+      "Music",
+      "Technology"
+    ],
+    "device": [
+      "Desktop",
+      "Mobile",
+      "TV",
+      "Tablet"
+    ],
+    "country": [
+      "CA",
+      "DE",
+      "IN",
+      "UK",
+      "US"
+    ]
+  },
+  "defaults": {
+    "views": 8162.5,
+    "likes": 372.5,
+    "comments": 68.0,
+    "watch_time_minutes": 50485.8963898899,
+    "video_length_minutes": 15.622957003741595,
+    "subscribers": 498491.0
+  },
+  "train_rows": 2400,
+  "test_rows": 600
+}

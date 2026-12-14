@@ -1,0 +1,28 @@
+{
+  "raw_rows": 3060,
+  "clean_rows": 3000,
+  "duplicates": 60,
+  "missing": {
+    "video_id": 0,
+    "date": 0,
+    "views": 153,
+    "likes": 153,
+    "comments": 152,
+    "watch_time_minutes": 155,
+    "video_length_minutes": 0,
+    "subscribers": 0,
+    "category": 0,
+    "device": 0,
+    "country": 153,
+    "ad_revenue_usd": 0
+  },
+  "iqr_outliers": {
+    "views": 291,
+    "likes": 309,
+    "comments": 298,
+    "watch_time_minutes": 288,
+    "video_length_minutes": 0,
+    "subscribers": 0,
+    "ad_revenue_usd": 306
+  }
+}
